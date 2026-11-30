@@ -16,15 +16,6 @@
    "filterable": 1
   },
   {
-   "key": "New5327",
-   "name": "创享影视",
-   "type": 1,
-   "api": "http://ys.cxkjg.cn/api/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "Real360",
    "name": "360资源",
    "type": 1,
@@ -4302,7 +4293,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-11-29 01:14:15 UTC",
+ "_generated_at": "2026-11-30 01:56:00 UTC",
  "_generator": "build_config.py",
- "_site_count": 22
+ "_site_count": 21
 }
