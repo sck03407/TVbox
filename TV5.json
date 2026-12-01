@@ -16,6 +16,15 @@
    "filterable": 1
   },
   {
+   "key": "New5327",
+   "name": "创享影视",
+   "type": 1,
+   "api": "http://ys.cxkjg.cn/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "Real360",
    "name": "360资源",
    "type": 1,
@@ -2363,6 +2372,12 @@
      ]
     },
     {
+     "name": "beIN Sports 1 France (720p)",
+     "urls": [
+      "http://92.118.39.47:8081/bein1fr/index.m3u8"
+     ]
+    },
+    {
      "name": "beIN Sports 1 Turk (1080p)",
      "urls": [
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad"
@@ -2451,12 +2466,6 @@
      "urls": [
       "http://31.148.48.15/Boks_TV/index.m3u8"
      ]
-    },
-    {
-     "name": "Brondby TV",
-     "urls": [
-      "https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8"
-     ]
     }
    ]
   },
@@ -2484,7 +2493,7 @@
     {
      "name": "4TV News (576p)",
      "urls": [
-      "https://fta.ektv.in/live/647/master.m3u8"
+      "https://cdn.pishow.tv/ott/live/1007/master.m3u8"
      ]
     },
     {
@@ -2698,21 +2707,21 @@
      ]
     },
     {
-     "name": "ABC News Live 3 (720p)",
+     "name": "ABC News Live 3 (1080p)",
      "urls": [
-      "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8"
+      "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8"
      ]
     },
     {
-     "name": "ABC News Live 4 (720p)",
+     "name": "ABC News Live 4 (1080p)",
      "urls": [
-      "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8"
+      "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8"
      ]
     },
     {
-     "name": "ABC News Live 5 (720p)",
+     "name": "ABC News Live 5 (1080p)",
      "urls": [
-      "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8"
+      "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8"
      ]
     },
     {
@@ -4293,7 +4302,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-11-30 01:56:00 UTC",
+ "_generated_at": "2026-12-01 09:22:52 UTC",
  "_generator": "build_config.py",
- "_site_count": 21
+ "_site_count": 22
 }
