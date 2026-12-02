@@ -2623,9 +2623,9 @@
      ]
     },
     {
-     "name": "A2 CNN",
+     "name": "A2 CNN (1080p)",
      "urls": [
-      "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
+      "https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
      ]
     },
     {
@@ -3006,18 +3006,6 @@
      ]
     },
     {
-     "name": "AXN (Spain) (1080p)",
-     "urls": [
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4238619703"
-     ]
-    },
-    {
-     "name": "AXN (Spain) HD (1080p)",
-     "urls": [
-      "http://90.170.214.40:9700/stream/avatel/axn/master.m3u8"
-     ]
-    },
-    {
      "name": "AXN Black (Germany)",
      "urls": [
       "http://46.244.99.71:8181/stream/35/index.m3u8"
@@ -3076,6 +3064,18 @@
      "urls": [
       "https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
      ]
+    },
+    {
+     "name": "AXN CEE Romania HD (576i)",
+     "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
+     ]
+    },
+    {
+     "name": "AXN Crime",
+     "urls": [
+      "http://88.212.7.14/live/viasat_film/index.m3u8"
+     ]
     }
    ]
   },
@@ -3086,6 +3086,12 @@
      "name": "Kanali 7 Ⓢ",
      "urls": [
       "https://fe.tring.al/delta/105/out/u/1200_1.m3u8"
+     ]
+    },
+    {
+     "name": "A2 CNN Albania",
+     "urls": [
+      "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
      ]
     },
     {
@@ -3375,12 +3381,6 @@
      "urls": [
       "https://i.mjh.nz/.r/sbs-sbst.m3u8"
      ]
-    },
-    {
-     "name": "Seven",
-     "urls": [
-      "https://i.mjh.nz/.r/seven-syd.m3u8"
-     ]
     }
    ]
   },
@@ -3500,18 +3500,6 @@
   {
    "group": "LibreTV·全球IPTV",
    "channels": [
-    {
-     "name": "AXN CEE Romania HD (576i)",
-     "urls": [
-      "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
-     ]
-    },
-    {
-     "name": "AXN Crime",
-     "urls": [
-      "http://88.212.7.14/live/viasat_film/index.m3u8"
-     ]
-    },
     {
      "name": "AXN Latin America (1080p)",
      "urls": [
@@ -3681,12 +3669,6 @@
      ]
     },
     {
-     "name": "Canal+ Action Europe (360p)",
-     "urls": [
-      "https://lb.iptvnetwork.net/ls28/10020/playlist.m3u8"
-     ]
-    },
-    {
      "name": "Canal+ Action Europe Austria",
      "urls": [
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc"
@@ -3798,6 +3780,24 @@
      "name": "Cine Catastrophe by Pluto TV",
      "urls": [
       "https://jmp2.uk/plu-65a69ef53af63d000825e0ee.m3u8"
+     ]
+    },
+    {
+     "name": "Cine d'Asie by Pluto TV",
+     "urls": [
+      "https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8"
+     ]
+    },
+    {
+     "name": "Cine Familiar (1080p)",
+     "urls": [
+      "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Cine Friki (1080p)",
+     "urls": [
+      "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8"
      ]
     }
    ]
@@ -4302,7 +4302,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-01 09:22:52 UTC",
+ "_generated_at": "2026-12-02 16:06:00 UTC",
  "_generator": "build_config.py",
  "_site_count": 22
 }
