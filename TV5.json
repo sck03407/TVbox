@@ -2701,9 +2701,9 @@
      ]
     },
     {
-     "name": "ABC News Live 2 (720p)",
+     "name": "ABC News Live 2 (1080p)",
      "urls": [
-      "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8"
+      "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8"
      ]
     },
     {
@@ -4302,7 +4302,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-02 16:06:00 UTC",
+ "_generated_at": "2026-12-03 20:33:02 UTC",
  "_generator": "build_config.py",
  "_site_count": 22
 }
