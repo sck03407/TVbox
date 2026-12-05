@@ -2545,6 +2545,12 @@
      ]
     },
     {
+     "name": "24 Horas (Chile) (1080p)",
+     "urls": [
+      "http://186.33.57.100:8000/play/a2sy/index.m3u8"
+     ]
+    },
+    {
      "name": "24 Kanal (720p)",
      "urls": [
       "https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8"
@@ -2644,6 +2650,12 @@
      "name": "A Haber (1080p)",
      "urls": [
       "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8"
+     ]
+    },
+    {
+     "name": "A Para (1080p)",
+     "urls": [
+      "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8"
      ]
     },
     {
@@ -2759,18 +2771,6 @@
      "urls": [
       "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8"
      ]
-    },
-    {
-     "name": "ABC-TV Paraguay",
-     "urls": [
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8"
-     ]
-    },
-    {
-     "name": "ABN Andhra Jyoti (1080p)",
-     "urls": [
-      "https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8"
-     ]
     }
    ]
   },
@@ -2880,6 +2880,12 @@
      ]
     },
     {
+     "name": "Alfa Dramas (720p)",
+     "urls": [
+      "https://av.hellasnet.tv/rst/alf/index.m3u8"
+     ]
+    },
+    {
      "name": "All Time Movies (576p)",
      "urls": [
       "https://fta.ektv.in/live/54/54_0.m3u8"
@@ -2889,12 +2895,6 @@
      "name": "Allo Cine (1080p)",
      "urls": [
       "https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8"
-     ]
-    },
-    {
-     "name": "AMC (United States) (1080p) [Geo-blocked]",
-     "urls": [
-      "http://41.205.93.154/AMC/index.m3u8"
      ]
     },
     {
@@ -3603,9 +3603,9 @@
      ]
     },
     {
-     "name": "Bollywood HD (576p)",
+     "name": "Bollywood HD (1080p)",
      "urls": [
-      "http://176.118.197.101/Bollywood_HD/index.m3u8"
+      "http://185.121.1.163:8083/Bollywood/index.m3u8"
      ]
     },
     {
@@ -4015,9 +4015,9 @@
      ]
     },
     {
-     "name": "BRIDGE (576p)",
+     "name": "Bollywood HD (576p)",
      "urls": [
-      "http://178.134.1.158:8081/BRIDGE/index.m3u8"
+      "http://176.118.197.101/Bollywood_HD/index.m3u8"
      ]
     }
    ]
@@ -4302,7 +4302,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-03 20:33:02 UTC",
+ "_generated_at": "2026-12-05 02:25:47 UTC",
  "_generator": "build_config.py",
  "_site_count": 22
 }
