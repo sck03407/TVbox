@@ -1,10 +1,303 @@
 {
  "sites": [
   {
-   "key": "建安采集",
-   "name": "影视 • 建安",
+   "key": "HER",
+   "name": "黑木耳",
    "type": 1,
-   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod"
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "台湾剧",
+    "韩国剧",
+    "欧美剧",
+    "香港剧",
+    "泰国剧",
+    "日本剧",
+    "记录片",
+    "动画片",
+    "海外剧",
+    "倫理片",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "搞笑",
+    "音乐",
+    "影视",
+    "汽车",
+    "体育",
+    "漫剧",
+    "玄幻",
+    "剧情",
+    "女性成长",
+    "权谋",
+    "豪门",
+    "奇幻",
+    "宫斗",
+    "脑洞",
+    "冒险",
+    "仙侠",
+    "喜剧",
+    "动作",
+    "悬疑",
+    "战神",
+    "刑侦",
+    "求生",
+    "商战",
+    "恐怖",
+    "武侠",
+    "爱情",
+    "AI漫剧",
+    "擦边剧",
+    "电影",
+    "连续剧",
+    "综艺",
+    "动漫",
+    "海外动漫",
+    "短剧大全",
+    "科幻"
+   ]
+  },
+  {
+   "key": "Real360",
+   "name": "360资源",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "香港剧",
+    "韩国剧",
+    "欧美剧",
+    "NBA",
+    "惊悚片",
+    "家庭篇",
+    "古装片",
+    "历史片",
+    "悬疑片",
+    "犯罪片",
+    "灾难片",
+    "纪录片",
+    "短片",
+    "动画片",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "欧美动漫",
+    "日韩动漫",
+    "足球",
+    "未分类",
+    "西部片",
+    "爽文短剧",
+    "现代都市",
+    "年代穿越",
+    "古装仙侠",
+    "女频恋爱",
+    "成长逆袭",
+    "电影",
+    "连续剧",
+    "综艺",
+    "动漫",
+    "体育",
+    "篮球",
+    "脑洞悬疑",
+    "反转爽剧"
+   ]
+  },
+  {
+   "key": "HuoHu",
+   "name": "火狐采集",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "欧美剧",
+    "香港剧",
+    "韩剧",
+    "日剧",
+    "马泰剧",
+    "动作片",
+    "爱情片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "记录片",
+    "内地剧",
+    "动画片",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫",
+    "台湾剧",
+    "大陆综艺",
+    "日韩综艺",
+    "港台综艺",
+    "欧美综艺",
+    "灾难片",
+    "悬疑片",
+    "犯罪片",
+    "奇幻片",
+    "预告片",
+    "足球",
+    "篮球",
+    "台球",
+    "其他赛事",
+    "古装仙侠",
+    "现代都市",
+    "穿越年代",
+    "言情总裁",
+    "重生民国",
+    "反转爽剧",
+    "脑洞悬疑",
+    "擦边短剧",
+    "AI漫剧",
+    "电视剧",
+    "电影",
+    "动漫",
+    "综艺",
+    "短剧",
+    "体育赛事"
+   ]
+  },
+  {
+   "key": "GuangSU",
+   "name": "光速",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/josn",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "剧情片",
+    "恐怖片",
+    "战争片",
+    "大陆剧",
+    "欧美剧",
+    "港澳剧",
+    "韩剧",
+    "动漫电影",
+    "日剧",
+    "台湾剧",
+    "泰剧",
+    "记录片",
+    "预告片",
+    "足球",
+    "篮球",
+    "台球",
+    "其他赛事",
+    "大陆综艺",
+    "日韩综艺",
+    "港台综艺",
+    "欧美综艺",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫",
+    "古装仙侠",
+    "现代都市",
+    "穿越年代",
+    "言情总裁",
+    "重生民国",
+    "反转爽剧",
+    "脑洞悬疑",
+    "擦边短剧",
+    "AI漫剧",
+    "电影",
+    "电视剧",
+    "综艺",
+    "动漫",
+    "体育赛事",
+    "短剧"
+   ]
+  },
+  {
+   "key": "HongNiu",
+   "name": "红牛资源",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/at/josn/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "港澳剧",
+    "日剧",
+    "欧美剧",
+    "台湾剧",
+    "泰剧",
+    "韩剧",
+    "纪录片",
+    "动漫电影",
+    "预告片",
+    "足球",
+    "篮球",
+    "台球",
+    "其他赛事",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫",
+    "大陆综艺",
+    "日韩综艺",
+    "港台综艺",
+    "欧美综艺",
+    "古装仙侠",
+    "现代都市",
+    "穿越年代",
+    "言情总裁",
+    "重生民国",
+    "反转爽剧",
+    "脑洞悬疑",
+    "擦边短剧",
+    "AI漫剧",
+    "电影",
+    "连续剧",
+    "综艺",
+    "动漫",
+    "体育赛事",
+    "短剧"
+   ]
   },
   {
    "key": "MD",
@@ -130,12 +423,12 @@
     "欧美剧",
     "体育",
     "解说",
+    "演唱会",
     "写真",
     "其他",
     "资讯",
     "公告",
-    "头条",
-    "演唱会"
+    "头条"
    ]
   },
   {
@@ -1624,6 +1917,12 @@
      ]
     },
     {
+     "name": "Fujian Straits TV",
+     "urls": [
+      "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8"
+     ]
+    },
+    {
      "name": "Guangdong Satellite TV",
      "urls": [
       "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8"
@@ -1723,6 +2022,12 @@
      "name": "Xi'an Silk Road Channel (404p) [Not 24/7]",
      "urls": [
       "http://stream2.xiancity.cn/xatv5/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Xiamen Star TV China",
+     "urls": [
+      "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8"
      ]
     },
     {
@@ -1843,18 +2148,6 @@
      "name": "Dongguan Comprehensive News Channel",
      "urls": [
       "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv"
-     ]
-    },
-    {
-     "name": "Harbin Comprehensive News Channel",
-     "urls": [
-      "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594"
-     ]
-    },
-    {
-     "name": "Hebi News Channel (480p) [Not 24/7]",
-     "urls": [
-      "http://pili-live-hls.hebitv.com/hebi/hebi.m3u8"
      ]
     }
    ]
@@ -2653,6 +2946,12 @@
      ]
     },
     {
+     "name": "A News (1080p)",
+     "urls": [
+      "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8"
+     ]
+    },
+    {
      "name": "A Para (1080p)",
      "urls": [
       "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8"
@@ -2764,12 +3063,6 @@
      "name": "ABC News Live 10 (1080p)",
      "urls": [
       "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8"
-     ]
-    },
-    {
-     "name": "ABC News Live (720p)",
-     "urls": [
-      "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8"
      ]
     }
    ]
@@ -2964,117 +3257,117 @@
      ]
     },
     {
-     "name": "Armenia Premium (720p)",
+     "name": "ANTENNA 2000s Movies",
      "urls": [
-      "http://stream.mcquack.net/123/index.m3u8"
+      "https://live.antenna-tv.com/2000s/index.m3u8"
      ]
     },
     {
-     "name": "Asianet Cinema (576p)",
+     "name": "ANTENNA Adventure",
      "urls": [
-      "https://b-tr1.planetcast.in/asianet/master.m3u8"
+      "https://live.antenna-tv.com/priklyucheniya/index.m3u8"
      ]
     },
     {
-     "name": "Asianet Movies (396p)",
+     "name": "ANTENNA Amoral",
      "urls": [
-      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
+      "https://live.antenna-tv.com/amoral/index.m3u8"
      ]
     },
     {
-     "name": "Aurora Media Films (720p)",
+     "name": "ANTENNA China & Hong Kong",
      "urls": [
-      "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
+      "https://live.antenna-tv.com/kitay/index.m3u8"
      ]
     },
     {
-     "name": "AVI Rewind (1080p)",
+     "name": "ANTENNA Crime",
      "urls": [
-      "http://45.70.201.81:8000/play/a010/index.m3u8"
+      "https://live.antenna-tv.com/kriminal-film/index.m3u8"
      ]
     },
     {
-     "name": "AXN (Brazil) (720p)",
+     "name": "ANTENNA Detective",
      "urls": [
-      "http://170.83.16.50/AXN/index.m3u8"
+      "https://live.antenna-tv.com/detektivy/index.m3u8"
      ]
     },
     {
-     "name": "AXN (Portugal) (1080p)",
+     "name": "ANTENNA Disaster Movies",
      "urls": [
-      "http://188.115.15.121:8000/play/a02z"
+      "https://live.antenna-tv.com/katastrofy/index.m3u8"
      ]
     },
     {
-     "name": "AXN Black (Germany)",
+     "name": "ANTENNA Epics & Legends",
      "urls": [
-      "http://46.244.99.71:8181/stream/35/index.m3u8"
+      "https://live.antenna-tv.com/epos/index.m3u8"
      ]
     },
     {
-     "name": "AXN Black (United States)",
+     "name": "ANTENNA Fantasy",
      "urls": [
-      "http://85.14.32.26:8800/udp/239.100.10.17:5000"
+      "https://live.antenna-tv.com/fentezi/index.m3u8"
      ]
     },
     {
-     "name": "AXN Black (United States) Czech Republic",
+     "name": "ANTENNA German Cinema",
      "urls": [
-      "http://88.212.15.50/live/test_black/playlist.m3u8"
+      "https://live.antenna-tv.com/nemeckoe/index.m3u8"
      ]
     },
     {
-     "name": "AXN Black (United States) Hungary (576p)",
+     "name": "ANTENNA History Movies",
      "urls": [
-      "http://141.94.193.53/axn_black/index.m3u8"
+      "https://live.antenna-tv.com/istoriya/index.m3u8"
      ]
     },
     {
-     "name": "AXN Black (United States) Poland (576p)",
+     "name": "ANTENNA Horror",
      "urls": [
-      "http://185.227.34.179:8080/axn-black/index.m3u8"
+      "https://live.antenna-tv.com/uzhasy/index.m3u8"
      ]
     },
     {
-     "name": "AXN Black (United States) Romania (576i)",
+     "name": "ANTENNA Korean Cinema",
      "urls": [
-      "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8"
+      "https://live.antenna-tv.com/koreyskoe/index.m3u8"
      ]
     },
     {
-     "name": "AXN CEE",
+     "name": "ANTENNA Mafia & Gangsters",
      "urls": [
-      "http://88.212.15.50/live/axn_hun/index.m3u8"
+      "https://live.antenna-tv.com/mafiya/index.m3u8"
      ]
     },
     {
-     "name": "AXN CEE Bulgary",
+     "name": "ANTENNA Martial Arts",
      "urls": [
-      "http://85.11.144.9:4222/AXN"
+      "https://live.antenna-tv.com/boevye-iskusstva/index.m3u8"
      ]
     },
     {
-     "name": "AXN CEE Czech Republic",
+     "name": "ANTENNA Monsters & Zombies",
      "urls": [
-      "http://88.212.15.50/live/test_axn/playlist.m3u8"
+      "https://live.antenna-tv.com/monstry/index.m3u8"
      ]
     },
     {
-     "name": "AXN CEE Romania",
+     "name": "ANTENNA New Releases",
      "urls": [
-      "https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
+      "https://live.antenna-tv.com/novinki/index.m3u8"
      ]
     },
     {
-     "name": "AXN CEE Romania HD (576i)",
+     "name": "ANTENNA War",
      "urls": [
-      "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
+      "https://live.antenna-tv.com/voennye/index.m3u8"
      ]
     },
     {
-     "name": "AXN Crime",
+     "name": "ANTENNA Westerns",
      "urls": [
-      "http://88.212.7.14/live/viasat_film/index.m3u8"
+      "https://live.antenna-tv.com/vesterny/index.m3u8"
      ]
     }
    ]
@@ -3501,6 +3794,120 @@
    "group": "LibreTV·全球IPTV",
    "channels": [
     {
+     "name": "Armenia Premium (720p)",
+     "urls": [
+      "http://stream.mcquack.net/123/index.m3u8"
+     ]
+    },
+    {
+     "name": "Asianet Cinema (576p)",
+     "urls": [
+      "https://b-tr1.planetcast.in/asianet/master.m3u8"
+     ]
+    },
+    {
+     "name": "Asianet Movies (396p)",
+     "urls": [
+      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
+     ]
+    },
+    {
+     "name": "Aurora Media Films (720p)",
+     "urls": [
+      "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
+     ]
+    },
+    {
+     "name": "AVI Rewind (1080p)",
+     "urls": [
+      "http://45.70.201.81:8000/play/a010/index.m3u8"
+     ]
+    },
+    {
+     "name": "AXN (Brazil) (720p)",
+     "urls": [
+      "http://170.83.16.50/AXN/index.m3u8"
+     ]
+    },
+    {
+     "name": "AXN (Portugal) (1080p)",
+     "urls": [
+      "http://188.115.15.121:8000/play/a02z"
+     ]
+    },
+    {
+     "name": "AXN Black (Germany)",
+     "urls": [
+      "http://46.244.99.71:8181/stream/35/index.m3u8"
+     ]
+    },
+    {
+     "name": "AXN Black (United States)",
+     "urls": [
+      "http://85.14.32.26:8800/udp/239.100.10.17:5000"
+     ]
+    },
+    {
+     "name": "AXN Black (United States) Czech Republic",
+     "urls": [
+      "http://88.212.15.50/live/test_black/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "AXN Black (United States) Hungary (576p)",
+     "urls": [
+      "http://141.94.193.53/axn_black/index.m3u8"
+     ]
+    },
+    {
+     "name": "AXN Black (United States) Poland (576p)",
+     "urls": [
+      "http://185.227.34.179:8080/axn-black/index.m3u8"
+     ]
+    },
+    {
+     "name": "AXN Black (United States) Romania (576i)",
+     "urls": [
+      "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8"
+     ]
+    },
+    {
+     "name": "AXN CEE",
+     "urls": [
+      "http://88.212.15.50/live/axn_hun/index.m3u8"
+     ]
+    },
+    {
+     "name": "AXN CEE Bulgary",
+     "urls": [
+      "http://85.11.144.9:4222/AXN"
+     ]
+    },
+    {
+     "name": "AXN CEE Czech Republic",
+     "urls": [
+      "http://88.212.15.50/live/test_axn/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "AXN CEE Romania",
+     "urls": [
+      "https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
+     ]
+    },
+    {
+     "name": "AXN CEE Romania HD (576i)",
+     "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
+     ]
+    },
+    {
+     "name": "AXN Crime",
+     "urls": [
+      "http://88.212.7.14/live/viasat_film/index.m3u8"
+     ]
+    },
+    {
      "name": "AXN Latin America (1080p)",
      "urls": [
       "http://138.121.15.230:9002/AXN/index.m3u8"
@@ -3684,120 +4091,6 @@
      "name": "Canal+ Action Europe Magyar",
      "urls": [
       "http://193.33.39.108:9016/play/a02n"
-     ]
-    },
-    {
-     "name": "Canal+ Action Europe Slovakia (720p)",
-     "urls": [
-      "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8"
-     ]
-    },
-    {
-     "name": "CCTV-6 [Geo-blocked]",
-     "urls": [
-      "https://live.eac-news.com/CCTV/streams/cctv6.m3u8"
-     ]
-    },
-    {
-     "name": "CCTV-6 HD (1080p)",
-     "urls": [
-      "http://69.30.245.50/live/cctv6.m3u8"
-     ]
-    },
-    {
-     "name": "CCTV-Storm Theater (1080p)",
-     "urls": [
-      "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub"
-     ]
-    },
-    {
-     "name": "CCTV-The First Theater (1080p)",
-     "urls": [
-      "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub"
-     ]
-    },
-    {
-     "name": "Charge! (1080p)",
-     "urls": [
-      "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8"
-     ]
-    },
-    {
-     "name": "CHC Action (1080p)",
-     "urls": [
-      "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8"
-     ]
-    },
-    {
-     "name": "CINDIE TV (1080p)",
-     "urls": [
-      "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8"
-     ]
-    },
-    {
-     "name": "Cine34 [Geo-blocked]",
-     "urls": [
-      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8"
-     ]
-    },
-    {
-     "name": "Cine34 HD (1080p)",
-     "urls": [
-      "https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8"
-     ]
-    },
-    {
-     "name": "Cine 666 by Pluto TV",
-     "urls": [
-      "https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8"
-     ]
-    },
-    {
-     "name": "Cine Action by Pluto TV",
-     "urls": [
-      "https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8"
-     ]
-    },
-    {
-     "name": "Cine Adrenalina",
-     "urls": [
-      "https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8"
-     ]
-    },
-    {
-     "name": "Cine Amor",
-     "urls": [
-      "https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8"
-     ]
-    },
-    {
-     "name": "Cine by Pluto TV",
-     "urls": [
-      "https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8"
-     ]
-    },
-    {
-     "name": "Cine Catastrophe by Pluto TV",
-     "urls": [
-      "https://jmp2.uk/plu-65a69ef53af63d000825e0ee.m3u8"
-     ]
-    },
-    {
-     "name": "Cine d'Asie by Pluto TV",
-     "urls": [
-      "https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8"
-     ]
-    },
-    {
-     "name": "Cine Familiar (1080p)",
-     "urls": [
-      "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Cine Friki (1080p)",
-     "urls": [
-      "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8"
      ]
     }
    ]
@@ -4302,7 +4595,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-06 05:19:56 UTC",
+ "_generated_at": "2026-12-07 01:51:54 UTC",
  "_generator": "build_config.py",
- "_site_count": 9
+ "_site_count": 13
 }
