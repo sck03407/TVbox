@@ -398,40 +398,6 @@
    ]
   },
   {
-   "key": "New5327",
-   "name": "创享影视",
-   "type": 1,
-   "api": "http://ys.cxkjg.cn/api/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "电影",
-    "连续剧",
-    "综艺",
-    "动漫",
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "港台剧",
-    "日韩剧",
-    "欧美剧",
-    "体育",
-    "解说",
-    "演唱会",
-    "写真",
-    "其他",
-    "资讯",
-    "公告",
-    "头条"
-   ]
-  },
-  {
    "key": "csp_Bili",
    "name": "哔哩合集",
    "type": 3,
@@ -2677,6 +2643,24 @@
      ]
     },
     {
+     "name": "beIN Sports English 1 (576p)",
+     "urls": [
+      "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports English 2 (576p)",
+     "urls": [
+      "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports English 3 (576p)",
+     "urls": [
+      "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+     ]
+    },
+    {
      "name": "beIN Sports USA (576p)",
      "urls": [
       "https://tvsen6.aynaott.com/beinsports/index.m3u8"
@@ -2740,24 +2724,6 @@
      "name": "Bicolor+ Premium 3 (720p)",
      "urls": [
       "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Bicolor+ Premium [Geo-blocked]",
-     "urls": [
-      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8"
-     ]
-    },
-    {
-     "name": "Billiard TV (1080p) [Geo-blocked]",
-     "urls": [
-      "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8"
-     ]
-    },
-    {
-     "name": "Boks TV (720p)",
-     "urls": [
-      "http://31.148.48.15/Boks_TV/index.m3u8"
      ]
     }
    ]
@@ -3077,12 +3043,6 @@
      ]
     },
     {
-     "name": "4ever Cinema (1080p)",
-     "urls": [
-      "http://stream.mcquack.net/258/index.m3u8"
-     ]
-    },
-    {
      "name": "24 Hour Free Movies (720p)",
      "urls": [
       "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8"
@@ -3368,6 +3328,12 @@
      "name": "ANTENNA Westerns",
      "urls": [
       "https://live.antenna-tv.com/vesterny/index.m3u8"
+     ]
+    },
+    {
+     "name": "Asianet Cinema (576p)",
+     "urls": [
+      "https://b-tr1.planetcast.in/asianet/master.m3u8"
      ]
     }
    ]
@@ -3794,18 +3760,6 @@
    "group": "LibreTV·全球IPTV",
    "channels": [
     {
-     "name": "Armenia Premium (720p)",
-     "urls": [
-      "http://stream.mcquack.net/123/index.m3u8"
-     ]
-    },
-    {
-     "name": "Asianet Cinema (576p)",
-     "urls": [
-      "https://b-tr1.planetcast.in/asianet/master.m3u8"
-     ]
-    },
-    {
      "name": "Asianet Movies (396p)",
      "urls": [
       "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
@@ -3998,12 +3952,6 @@
      ]
     },
     {
-     "name": "Blokbaster HD (1080p)",
-     "urls": [
-      "http://stream.mcquack.net/364/index.m3u8"
-     ]
-    },
-    {
      "name": "Bollygold (1080p)",
      "urls": [
       "https://jmp2.uk/stvp-IN4000600Q"
@@ -4092,6 +4040,24 @@
      "urls": [
       "http://193.33.39.108:9016/play/a02n"
      ]
+    },
+    {
+     "name": "Canal+ Action Europe Slovakia (720p)",
+     "urls": [
+      "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8"
+     ]
+    },
+    {
+     "name": "CCTV-6 [Geo-blocked]",
+     "urls": [
+      "https://live.eac-news.com/CCTV/streams/cctv6.m3u8"
+     ]
+    },
+    {
+     "name": "CCTV-6 HD (1080p)",
+     "urls": [
+      "http://69.30.245.50/live/cctv6.m3u8"
+     ]
     }
    ]
   },
@@ -4110,20 +4076,13 @@
      "urls": [
       "http://176.118.197.101/2x2/index.m3u8",
       "http://185.23.80.23:8080/2x2/index.m3u8",
-      "http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8",
-      "http://s7.merlive.am/2x2/index.m3u8"
+      "http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8"
      ]
     },
     {
      "name": "2x2 (576i)",
      "urls": [
       "https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https"
-     ]
-    },
-    {
-     "name": "2x2 SD (576p)",
-     "urls": [
-      "http://stream.mcquack.net/187/index.m3u8"
      ]
     },
     {
@@ -4159,47 +4118,20 @@
     {
      "name": "365 days TV (576p)",
      "urls": [
-      "http://stream.mcquack.net/70/index.m3u8",
       "https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv",
       "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8"
      ]
     },
     {
-     "name": ".black (576p)",
-     "urls": [
-      "http://stream.mcquack.net/263/index.m3u8"
-     ]
-    },
-    {
      "name": ".red (576p)",
      "urls": [
-      "http://5.188.159.128:8070/RED/index.m3u8",
-      "http://stream.mcquack.net/69/index.m3u8"
+      "http://5.188.159.128:8070/RED/index.m3u8"
      ]
     },
     {
      "name": ".red HD (1080p)",
      "urls": [
       "http://178.134.1.158:8081/red/index.m3u8"
-     ]
-    },
-    {
-     "name": ".sci-fi (576p)",
-     "urls": [
-      "http://s7.merlive.am/Sci-Fi/index.m3u8",
-      "http://stream.mcquack.net/180/index.m3u8"
-     ]
-    },
-    {
-     "name": "A1 (576p)",
-     "urls": [
-      "http://s7.merlive.am/Amedia1/index.m3u8"
-     ]
-    },
-    {
-     "name": "A2 (576p)",
-     "urls": [
-      "http://s7.merlive.am/Amedia2/index.m3u8"
      ]
     },
     {
@@ -4215,12 +4147,6 @@
      ]
     },
     {
-     "name": "Amedia Hit (1080p)",
-     "urls": [
-      "http://stream.mcquack.net/162/index.m3u8"
-     ]
-    },
-    {
      "name": "Amedia Hit (576p)",
      "urls": [
       "http://flussonic.linkintel.ru/amedia-hit/index.m3u8"
@@ -4230,21 +4156,7 @@
      "name": "Ani (576p)",
      "urls": [
       "http://46.32.176.50/anitv/index.m3u8",
-      "http://flussonic.linkintel.ru/Ani/index.m3u8",
-      "http://s7.merlive.am/Ani/index.m3u8",
-      "http://stream.mcquack.net/306/index.m3u8"
-     ]
-    },
-    {
-     "name": "Animal Planet (1080p)",
-     "urls": [
-      "http://stream.mcquack.net/114/index.m3u8"
-     ]
-    },
-    {
-     "name": "Animal Planet (576p)",
-     "urls": [
-      "http://s7.merlive.am/animalplanet/index.m3u8"
+      "http://flussonic.linkintel.ru/Ani/index.m3u8"
      ]
     },
     {
@@ -4269,8 +4181,6 @@
     {
      "name": "Avto24 (576p)",
      "urls": [
-      "http://s7.merlive.am/avto24/index.m3u8",
-      "http://stream.mcquack.net/78/index.m3u8",
       "https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv"
      ]
     },
@@ -4301,16 +4211,92 @@
      ]
     },
     {
-     "name": "Boks TV (576p)",
-     "urls": [
-      "http://s7.merlive.am/BoxTV/index.m3u8",
-      "http://stream.mcquack.net/154/index.m3u8"
-     ]
-    },
-    {
      "name": "Bollywood HD (576p)",
      "urls": [
       "http://176.118.197.101/Bollywood_HD/index.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE (576p)",
+     "urls": [
+      "http://178.134.1.158:8081/BRIDGE/index.m3u8",
+      "http://194.143.148.28:8080/RT_DOC/index.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE Classic (576p)",
+     "urls": [
+      "http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8",
+      "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv"
+     ]
+    },
+    {
+     "name": "BRIDGE Dance (720p) [Geo-blocked]",
+     "urls": [
+      "https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE Hits (576p)",
+     "urls": [
+      "http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE Jazz (720p) [Geo-blocked]",
+     "urls": [
+      "https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE Rap (720p) [Geo-blocked]",
+     "urls": [
+      "https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed9990affe00013a80b1/720p.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE RNB (720p) [Geo-blocked]",
+     "urls": [
+      "https://bridgemedia-hls.cdnvideo.ru/hls/live/6affedb990affe00013a80b2/720p.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE Rock (576p)",
+     "urls": [
+      "http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE Soul (720p) [Geo-blocked]",
+     "urls": [
+      "https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE Symphony (720p) [Geo-blocked]",
+     "urls": [
+      "https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8"
+     ]
+    },
+    {
+     "name": "BRIDGE Vostok (720p) [Geo-blocked]",
+     "urls": [
+      "https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8"
+     ]
+    },
+    {
+     "name": "Carousel (720p)",
+     "urls": [
+      "http://185.37.150.46/Karusel/index.m3u8"
+     ]
+    },
+    {
+     "name": "Carousel (576p)",
+     "urls": [
+      "http://31.148.5.241/kanal_8/index.m3u8",
+      "http://88.212.15.50/live/test_karusel/playlist.m3u8",
+      "http://flussonic.linkintel.ru/Karusel/index.m3u8",
+      "https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8"
      ]
     }
    ]
@@ -4595,7 +4581,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-07 01:51:54 UTC",
+ "_generated_at": "2026-12-08 06:45:24 UTC",
  "_generator": "build_config.py",
- "_site_count": 13
+ "_site_count": 12
 }
