@@ -398,6 +398,40 @@
    ]
   },
   {
+   "key": "New5327",
+   "name": "创享影视",
+   "type": 1,
+   "api": "http://ys.cxkjg.cn/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "电影",
+    "连续剧",
+    "综艺",
+    "动漫",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "港台剧",
+    "日韩剧",
+    "欧美剧",
+    "体育",
+    "解说",
+    "演唱会",
+    "写真",
+    "其他",
+    "资讯",
+    "公告",
+    "头条"
+   ]
+  },
+  {
    "key": "csp_Bili",
    "name": "哔哩合集",
    "type": 3,
@@ -2170,42 +2204,6 @@
      ]
     },
     {
-     "name": "NOW新闻台",
-     "urls": [
-      "http://cdn.123.rr.kg/163189/now"
-     ]
-    },
-    {
-     "name": "澳门莲花",
-     "urls": [
-      "http://cdn6.123.rr.kg/163189/amlh"
-     ]
-    },
-    {
-     "name": "澳门综艺",
-     "urls": [
-      "http://cdn6.123.rr.kg/163189/amzy"
-     ]
-    },
-    {
-     "name": "澳视卫星",
-     "urls": [
-      "http://cdn6.123.rr.kg/163189/as"
-     ]
-    },
-    {
-     "name": "澳视澳门",
-     "urls": [
-      "http://cdn6.123.rr.kg/163189/asam"
-     ]
-    },
-    {
-     "name": "澳门体育",
-     "urls": [
-      "http://cdn6.123.rr.kg/163189/amty"
-     ]
-    },
-    {
      "name": "纬来体育",
      "urls": [
       "https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714"
@@ -2419,6 +2417,42 @@
      "name": "Redbull",
      "urls": [
       "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8"
+     ]
+    },
+    {
+     "name": "HollyWire",
+     "urls": [
+      "https://bozztv.com/hwotta/playlist/HD3400/HD3400.m3u8"
+     ]
+    },
+    {
+     "name": "MovieSphere",
+     "urls": [
+      "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Wild Earth",
+     "urls": [
+      "https://wildearth-plex.amagi.tv/masterR1080p.m3u8"
+     ]
+    },
+    {
+     "name": "Action Hollywood",
+     "urls": [
+      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Mytime Movie",
+     "urls": [
+      "https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "BBC Earth",
+     "urls": [
+      "https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8"
      ]
     }
    ]
@@ -3822,7 +3856,7 @@
     {
      "name": "AXN Black (United States) Romania (576i)",
      "urls": [
-      "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8"
+      "http://92.83.151.161:8808/play/a053/index.m3u8"
      ]
     },
     {
@@ -3850,9 +3884,9 @@
      ]
     },
     {
-     "name": "AXN CEE Romania HD (576i)",
+     "name": "AXN CEE Romania HD (1080i)",
      "urls": [
-      "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
+      "http://92.83.151.161:8808/play/a049/index.m3u8"
      ]
     },
     {
@@ -4123,12 +4157,6 @@
      ]
     },
     {
-     "name": ".red (576p)",
-     "urls": [
-      "http://5.188.159.128:8070/RED/index.m3u8"
-     ]
-    },
-    {
      "name": ".red HD (1080p)",
      "urls": [
       "http://178.134.1.158:8081/red/index.m3u8"
@@ -4226,7 +4254,6 @@
     {
      "name": "BRIDGE Classic (576p)",
      "urls": [
-      "http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8",
       "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv"
      ]
     },
@@ -4234,12 +4261,6 @@
      "name": "BRIDGE Dance (720p) [Geo-blocked]",
      "urls": [
       "https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8"
-     ]
-    },
-    {
-     "name": "BRIDGE Hits (576p)",
-     "urls": [
-      "http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8"
      ]
     },
     {
@@ -4297,6 +4318,24 @@
       "http://88.212.15.50/live/test_karusel/playlist.m3u8",
       "http://flussonic.linkintel.ru/Karusel/index.m3u8",
       "https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8"
+     ]
+    },
+    {
+     "name": "Carousel International (576p)",
+     "urls": [
+      "https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv"
+     ]
+    },
+    {
+     "name": "Cartoon Classics",
+     "urls": [
+      "http://88.218.242.237:8001/Cartoon_Classics"
+     ]
+    },
+    {
+     "name": "Channel 4 (1080p)",
+     "urls": [
+      "https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8"
      ]
     }
    ]
@@ -4581,7 +4620,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-08 06:45:24 UTC",
+ "_generated_at": "2026-12-09 04:47:13 UTC",
  "_generator": "build_config.py",
- "_site_count": 12
+ "_site_count": 13
 }
