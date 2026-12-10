@@ -398,40 +398,6 @@
    ]
   },
   {
-   "key": "New5327",
-   "name": "创享影视",
-   "type": 1,
-   "api": "http://ys.cxkjg.cn/api/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "电影",
-    "连续剧",
-    "综艺",
-    "动漫",
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "港台剧",
-    "日韩剧",
-    "欧美剧",
-    "体育",
-    "解说",
-    "演唱会",
-    "写真",
-    "其他",
-    "资讯",
-    "公告",
-    "头条"
-   ]
-  },
-  {
    "key": "csp_Bili",
    "name": "哔哩合集",
    "type": 3,
@@ -3203,12 +3169,6 @@
      ]
     },
     {
-     "name": "AMC Europe Romania (576i)",
-     "urls": [
-      "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8"
-     ]
-    },
-    {
      "name": "AMC Latin America (1080p)",
      "urls": [
       "http://15.204.246.24:8080/AMCHD/index.m3u8"
@@ -3368,6 +3328,12 @@
      "name": "Asianet Cinema (576p)",
      "urls": [
       "https://b-tr1.planetcast.in/asianet/master.m3u8"
+     ]
+    },
+    {
+     "name": "Asianet Movies (396p)",
+     "urls": [
+      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
      ]
     }
    ]
@@ -3794,12 +3760,6 @@
    "group": "LibreTV·全球IPTV",
    "channels": [
     {
-     "name": "Asianet Movies (396p)",
-     "urls": [
-      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
-     ]
-    },
-    {
      "name": "Aurora Media Films (720p)",
      "urls": [
       "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
@@ -3944,15 +3904,15 @@
      ]
     },
     {
-     "name": "B4U Kadak (1080p)",
+     "name": "B4U Kadak (576p)",
      "urls": [
-      "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8"
+      "https://cdn.pishow.tv/ott/live/227/master.m3u8"
      ]
     },
     {
-     "name": "B4U Movies (1080p)",
+     "name": "B4U Movies (576p)",
      "urls": [
-      "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8"
+      "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass"
      ]
     },
     {
@@ -4006,7 +3966,7 @@
     {
      "name": "Bom Cine (576p)",
      "urls": [
-      "https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8"
+      "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
      ]
     },
     {
@@ -4092,6 +4052,12 @@
      "urls": [
       "http://69.30.245.50/live/cctv6.m3u8"
      ]
+    },
+    {
+     "name": "CCTV-Storm Theater (1080p)",
+     "urls": [
+      "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub"
+     ]
     }
    ]
   },
@@ -4101,8 +4067,7 @@
     {
      "name": "1HD Music Television (1080p)",
      "urls": [
-      "http://176.118.197.101/1HD/index.m3u8",
-      "https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8"
+      "http://176.118.197.101/1HD/index.m3u8"
      ]
     },
     {
@@ -4152,8 +4117,7 @@
     {
      "name": "365 days TV (576p)",
      "urls": [
-      "https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8"
+      "https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv"
      ]
     },
     {
@@ -4188,22 +4152,10 @@
      ]
     },
     {
-     "name": "Arsenal (576p)",
-     "urls": [
-      "https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
-     ]
-    },
-    {
      "name": "ART (576p)",
      "urls": [
       "http://89.104.114.24:8080/art/index.m3u8",
       "http://185.23.80.23:8080/ART/index.m3u8"
-     ]
-    },
-    {
-     "name": "Auto Plus (1080p)",
-     "urls": [
-      "https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8"
      ]
     },
     {
@@ -4336,6 +4288,30 @@
      "name": "Channel 4 (1080p)",
      "urls": [
       "https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8"
+     ]
+    },
+    {
+     "name": "Channel 4 (576p)",
+     "urls": [
+      "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Channel 5 (576p)",
+     "urls": [
+      "http://31.148.5.241/kanal_5/index.m3u8"
+     ]
+    },
+    {
+     "name": "Channel 5 International (576i)",
+     "urls": [
+      "https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
+     ]
+    },
+    {
+     "name": "Channel 5 International (576p)",
+     "urls": [
+      "https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv"
      ]
     }
    ]
@@ -4620,7 +4596,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-09 04:47:13 UTC",
+ "_generated_at": "2026-12-10 08:50:07 UTC",
  "_generator": "build_config.py",
- "_site_count": 13
+ "_site_count": 12
 }
