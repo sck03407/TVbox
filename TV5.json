@@ -3043,6 +3043,12 @@
      ]
     },
     {
+     "name": "4Y",
+     "urls": [
+      "https://allinonereborn2.online/xc/index.php?id=293545"
+     ]
+    },
+    {
      "name": "24 Hour Free Movies (720p)",
      "urls": [
       "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8"
@@ -3166,6 +3172,12 @@
      "name": "AMC Europe Hungary",
      "urls": [
       "http://88.212.7.14/live/amc_hun/index.m3u8"
+     ]
+    },
+    {
+     "name": "AMC Europe Ukraine",
+     "urls": [
+      "https://allinonereborn2.online/xc/index.php?id=293286"
      ]
     },
     {
@@ -3322,18 +3334,6 @@
      "name": "ANTENNA Westerns",
      "urls": [
       "https://live.antenna-tv.com/vesterny/index.m3u8"
-     ]
-    },
-    {
-     "name": "Asianet Cinema (576p)",
-     "urls": [
-      "https://b-tr1.planetcast.in/asianet/master.m3u8"
-     ]
-    },
-    {
-     "name": "Asianet Movies (396p)",
-     "urls": [
-      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
      ]
     }
    ]
@@ -3760,6 +3760,18 @@
    "group": "LibreTV·全球IPTV",
    "channels": [
     {
+     "name": "Asianet Cinema (576p)",
+     "urls": [
+      "https://b-tr1.planetcast.in/asianet/master.m3u8"
+     ]
+    },
+    {
+     "name": "Asianet Movies (396p)",
+     "urls": [
+      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
+     ]
+    },
+    {
      "name": "Aurora Media Films (720p)",
      "urls": [
       "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
@@ -4045,18 +4057,6 @@
      "name": "CCTV-6 [Geo-blocked]",
      "urls": [
       "https://live.eac-news.com/CCTV/streams/cctv6.m3u8"
-     ]
-    },
-    {
-     "name": "CCTV-6 HD (1080p)",
-     "urls": [
-      "http://69.30.245.50/live/cctv6.m3u8"
-     ]
-    },
-    {
-     "name": "CCTV-Storm Theater (1080p)",
-     "urls": [
-      "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub"
      ]
     }
    ]
@@ -4596,7 +4596,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-10 08:50:07 UTC",
+ "_generated_at": "2026-12-11 10:11:09 UTC",
  "_generator": "build_config.py",
  "_site_count": 12
 }
