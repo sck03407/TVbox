@@ -2643,6 +2643,12 @@
      ]
     },
     {
+     "name": "beIN Sports (720p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
+     ]
+    },
+    {
      "name": "beIN Sports English 1 (576p)",
      "urls": [
       "http://27.124.71.27/beIN_Sports_1/index.m3u8"
@@ -2719,12 +2725,6 @@
      "urls": [
       "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8"
      ]
-    },
-    {
-     "name": "Bicolor+ Premium 3 (720p)",
-     "urls": [
-      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8"
-     ]
     }
    ]
   },
@@ -2768,9 +2768,9 @@
      ]
     },
     {
-     "name": "7 Info",
+     "name": "7 Info (1080p)",
      "urls": [
-      "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8"
+      "https://stream.7info.net/live/7info/index.m3u8"
      ]
     },
     {
@@ -2834,9 +2834,9 @@
      ]
     },
     {
-     "name": "24 TV (720p)",
+     "name": "24 TV (1080p)",
      "urls": [
-      "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8"
+      "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8"
      ]
     },
     {
@@ -2864,9 +2864,9 @@
      ]
     },
     {
-     "name": "360 (720p) [Not 24/7]",
+     "name": "360 (1080p)",
      "urls": [
-      "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8"
+      "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
      ]
     },
     {
@@ -3043,12 +3043,6 @@
      ]
     },
     {
-     "name": "4Y",
-     "urls": [
-      "https://allinonereborn2.online/xc/index.php?id=293545"
-     ]
-    },
-    {
      "name": "24 Hour Free Movies (720p)",
      "urls": [
       "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8"
@@ -3172,12 +3166,6 @@
      "name": "AMC Europe Hungary",
      "urls": [
       "http://88.212.7.14/live/amc_hun/index.m3u8"
-     ]
-    },
-    {
-     "name": "AMC Europe Ukraine",
-     "urls": [
-      "https://allinonereborn2.online/xc/index.php?id=293286"
      ]
     },
     {
@@ -3334,6 +3322,18 @@
      "name": "ANTENNA Westerns",
      "urls": [
       "https://live.antenna-tv.com/vesterny/index.m3u8"
+     ]
+    },
+    {
+     "name": "Asianet Cinema (576p)",
+     "urls": [
+      "https://b-tr1.planetcast.in/asianet/master.m3u8"
+     ]
+    },
+    {
+     "name": "Asianet Movies (396p)",
+     "urls": [
+      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
      ]
     }
    ]
@@ -3760,18 +3760,6 @@
    "group": "LibreTV·全球IPTV",
    "channels": [
     {
-     "name": "Asianet Cinema (576p)",
-     "urls": [
-      "https://b-tr1.planetcast.in/asianet/master.m3u8"
-     ]
-    },
-    {
-     "name": "Asianet Movies (396p)",
-     "urls": [
-      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
-     ]
-    },
-    {
      "name": "Aurora Media Films (720p)",
      "urls": [
       "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
@@ -3910,9 +3898,9 @@
      ]
     },
     {
-     "name": "B4U Bhojpuri Plus (1080p)",
+     "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
      "urls": [
-      "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8"
+      "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8"
      ]
     },
     {
@@ -3924,7 +3912,7 @@
     {
      "name": "B4U Movies (576p)",
      "urls": [
-      "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass"
+      "https://cdn.pishow.tv/ott/live/419/master.m3u8"
      ]
     },
     {
@@ -4042,12 +4030,6 @@
      ]
     },
     {
-     "name": "Canal+ Action Europe Magyar",
-     "urls": [
-      "http://193.33.39.108:9016/play/a02n"
-     ]
-    },
-    {
      "name": "Canal+ Action Europe Slovakia (720p)",
      "urls": [
       "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8"
@@ -4057,6 +4039,24 @@
      "name": "CCTV-6 [Geo-blocked]",
      "urls": [
       "https://live.eac-news.com/CCTV/streams/cctv6.m3u8"
+     ]
+    },
+    {
+     "name": "CCTV-6 HD (1080p)",
+     "urls": [
+      "http://69.30.245.50/live/cctv6.m3u8"
+     ]
+    },
+    {
+     "name": "CCTV-Storm Theater (1080p)",
+     "urls": [
+      "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub"
+     ]
+    },
+    {
+     "name": "CCTV-The First Theater (1080p)",
+     "urls": [
+      "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub"
      ]
     }
    ]
@@ -4596,7 +4596,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-12 10:31:12 UTC",
+ "_generated_at": "2026-12-13 08:33:57 UTC",
  "_generator": "build_config.py",
  "_site_count": 12
 }
