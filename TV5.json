@@ -2122,60 +2122,6 @@
    "group": "LibreTV·港澳台海外",
    "channels": [
     {
-     "name": "中视新闻",
-     "urls": [
-      "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "中天新闻",
-     "urls": [
-      "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "TVBS新闻",
-     "urls": [
-      "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "民视新闻",
-     "urls": [
-      "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "华视新闻",
-     "urls": [
-      "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "东森新闻",
-     "urls": [
-      "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "三立新闻",
-     "urls": [
-      "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "LIVE三立",
-     "urls": [
-      "https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "纬来体育",
-     "urls": [
-      "https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714"
-     ]
-    },
-    {
      "name": "TVB星河",
      "urls": [
       "https://cdn3.indevs.in/stream/live/tvbxh/"
@@ -2374,18 +2320,6 @@
      ]
     },
     {
-     "name": "Newsy",
-     "urls": [
-      "https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index_8.m3u8"
-     ]
-    },
-    {
-     "name": "Redbull",
-     "urls": [
-      "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8"
-     ]
-    },
-    {
      "name": "HollyWire",
      "urls": [
       "https://bozztv.com/hwotta/playlist/HD3400/HD3400.m3u8"
@@ -2416,9 +2350,75 @@
      ]
     },
     {
-     "name": "BBC Earth",
+     "name": "The First",
      "urls": [
-      "https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8"
+      "https://thefirst-oando.amagi.tv/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Kartoon Channel",
+     "urls": [
+      "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "ION Plus",
+     "urls": [
+      "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "History Hit",
+     "urls": [
+      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Outdoor Channel",
+     "urls": [
+      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Universal Movies",
+     "urls": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/e7275bfb-fb8d-49d8-969f-854481fa7e71/4.m3u8"
+     ]
+    },
+    {
+     "name": "Universal Action",
+     "urls": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/fd4a4071-8a85-4989-9e8b-446ace3b7127/4.m3u8"
+     ]
+    },
+    {
+     "name": "Universal Western",
+     "urls": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/a121f0f1-6195-47d3-aaeb-aebe124b0511/4.m3u8"
+     ]
+    },
+    {
+     "name": "Universal Crime",
+     "urls": [
+      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8c099bf8-0c15-481f-a109-1a3162361da8/4.m3u8"
+     ]
+    },
+    {
+     "name": "CW Gold",
+     "urls": [
+      "https://d1d726ny1vain2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-femoe55fvrdvc/3bef8470-bcb1-49b1-a816-0737fa4c27cd/0.m3u8"
+     ]
+    },
+    {
+     "name": "CW Forever",
+     "urls": [
+      "https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8"
+     ]
+    },
+    {
+     "name": "Sony One Action HITS",
+     "urls": [
+      "https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/playlist.m3u8"
      ]
     }
    ]
@@ -2631,15 +2631,57 @@
      ]
     },
     {
-     "name": "beIN Sports 1 France (720p)",
+     "name": "beIN Sports 1 (720p)",
      "urls": [
-      "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
      ]
     },
     {
-     "name": "beIN Sports 1 Turk (1080p)",
+     "name": "beIN Sports 1 France (1080p)",
      "urls": [
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad"
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports 2 (720p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports 3 (720p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports 4 (1080p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports 5 (1080p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports 6 (1080p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports 7 (1080p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Sports 8 (1080p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8"
      ]
     },
     {
@@ -2649,27 +2691,27 @@
      ]
     },
     {
-     "name": "beIN Sports English 1 (576p)",
+     "name": "beIN Sports English 1 (1080p)",
      "urls": [
-      "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8"
      ]
     },
     {
-     "name": "beIN Sports English 2 (576p)",
+     "name": "beIN Sports News (1080p)",
      "urls": [
-      "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8"
      ]
     },
     {
-     "name": "beIN Sports English 3 (576p)",
+     "name": "beIN Sports Xtra 1 (1080p)",
      "urls": [
-      "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8"
      ]
     },
     {
-     "name": "beIN Sports USA (576p)",
+     "name": "beIN Sports Xtra 2 (1080p)",
      "urls": [
-      "https://tvsen6.aynaott.com/beinsports/index.m3u8"
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8"
      ]
     },
     {
@@ -2682,48 +2724,6 @@
      "name": "beIN SPORTS XTRA en Espanol (1080p)",
      "urls": [
       "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-     ]
-    },
-    {
-     "name": "BEK Sports West (720p)",
-     "urls": [
-      "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Belarus-5 (1080p) [Not 24/7]",
-     "urls": [
-      "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Belarus-5 HD (1080p)",
-     "urls": [
-      "http://178.124.179.122:8080/BT5/index.m3u8"
-     ]
-    },
-    {
-     "name": "Belarus-5 Internet (1080p) [Not 24/7]",
-     "urls": [
-      "https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Bellator MMA",
-     "urls": [
-      "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8"
-     ]
-    },
-    {
-     "name": "Bicolor+ (720p)",
-     "urls": [
-      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Bicolor+ Premium 2 (720p)",
-     "urls": [
-      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8"
      ]
     }
    ]
@@ -3916,6 +3916,30 @@
      ]
     },
     {
+     "name": "beIN Movies 1 Premiere (720p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Movies 2 Action (720p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Movies 3 Drama (720p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
+     ]
+    },
+    {
+     "name": "beIN Movies 4 Family (720p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
+     ]
+    },
+    {
      "name": "BET Cinema",
      "urls": [
       "https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8"
@@ -4033,30 +4057,6 @@
      "name": "Canal+ Action Europe Slovakia (720p)",
      "urls": [
       "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8"
-     ]
-    },
-    {
-     "name": "CCTV-6 [Geo-blocked]",
-     "urls": [
-      "https://live.eac-news.com/CCTV/streams/cctv6.m3u8"
-     ]
-    },
-    {
-     "name": "CCTV-6 HD (1080p)",
-     "urls": [
-      "http://69.30.245.50/live/cctv6.m3u8"
-     ]
-    },
-    {
-     "name": "CCTV-Storm Theater (1080p)",
-     "urls": [
-      "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub"
-     ]
-    },
-    {
-     "name": "CCTV-The First Theater (1080p)",
-     "urls": [
-      "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub"
      ]
     }
    ]
@@ -4596,7 +4596,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-13 08:33:57 UTC",
+ "_generated_at": "2026-12-14 08:58:54 UTC",
  "_generator": "build_config.py",
  "_site_count": 12
 }
