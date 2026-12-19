@@ -2553,6 +2553,12 @@
      ]
     },
     {
+     "name": "Alkass SHOOF 3 (1080p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
+     ]
+    },
+    {
      "name": "Alkass SHOOF (1080p)",
      "urls": [
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8"
@@ -2718,12 +2724,6 @@
      "name": "beIN Sports 1 France (1080p)",
      "urls": [
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-     ]
-    },
-    {
-     "name": "beIN Sports 2 (720p)",
-     "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
      ]
     }
    ]
@@ -3760,6 +3760,12 @@
    "group": "LibreTV·全球IPTV",
    "channels": [
     {
+     "name": "Atrescine (1080i)",
+     "urls": [
+      "http://138.59.177.78:9999/play/a0fv/index.m3u8"
+     ]
+    },
+    {
      "name": "Aurora Media Films (720p)",
      "urls": [
       "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
@@ -4051,12 +4057,6 @@
      "name": "Canal+ Action Europe Czechia",
      "urls": [
       "http://46.149.191.219:9106/play/a01g"
-     ]
-    },
-    {
-     "name": "Canal+ Action Europe Slovakia (720p)",
-     "urls": [
-      "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8"
      ]
     }
    ]
@@ -4596,7 +4596,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-17 23:35:56 UTC",
+ "_generated_at": "2026-12-18 23:38:42 UTC",
  "_generator": "build_config.py",
  "_site_count": 12
 }
