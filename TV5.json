@@ -2380,45 +2380,45 @@
      ]
     },
     {
-     "name": "Universal Movies",
+     "name": "StarPlus",
      "urls": [
-      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/e7275bfb-fb8d-49d8-969f-854481fa7e71/4.m3u8"
+      "https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8"
      ]
     },
     {
-     "name": "Universal Action",
+     "name": "Safeer TV",
      "urls": [
-      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/fd4a4071-8a85-4989-9e8b-446ace3b7127/4.m3u8"
+      "https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8"
      ]
     },
     {
-     "name": "Universal Western",
+     "name": "Wild Planet",
      "urls": [
-      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/a121f0f1-6195-47d3-aaeb-aebe124b0511/4.m3u8"
+      "https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8"
      ]
     },
     {
-     "name": "Universal Crime",
+     "name": "Wonder",
      "urls": [
-      "https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8c099bf8-0c15-481f-a109-1a3162361da8/4.m3u8"
+      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wondernz-samsungnz/playlist.m3u8"
      ]
     },
     {
-     "name": "CW Gold",
+     "name": "Black News Channel",
      "urls": [
-      "https://d1d726ny1vain2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-femoe55fvrdvc/3bef8470-bcb1-49b1-a816-0737fa4c27cd/0.m3u8"
+      "https://blacknewschannel-vizio.amagi.tv/playlist.m3u8"
      ]
     },
     {
-     "name": "CW Forever",
+     "name": "BX Culture",
      "urls": [
-      "https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8"
+      "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8"
      ]
     },
     {
-     "name": "Sony One Action HITS",
+     "name": "BX Inform",
      "urls": [
-      "https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/playlist.m3u8"
+      "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8"
      ]
     }
    ]
@@ -3169,15 +3169,21 @@
      ]
     },
     {
-     "name": "AMC Latin America (1080p)",
+     "name": "AMC Europe Poland (720p)",
      "urls": [
-      "http://15.204.246.24:8080/AMCHD/index.m3u8"
+      "http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8"
      ]
     },
     {
-     "name": "AMC Latin America Brazil (720p)",
+     "name": "AMC Europe Spain (720p)",
      "urls": [
-      "http://170.83.49.66:8083/AMCHD/index.m3u8"
+      "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
+     ]
+    },
+    {
+     "name": "AMC Latin America (1080p)",
+     "urls": [
+      "http://15.204.246.24:8080/AMCHD/index.m3u8"
      ]
     },
     {
@@ -3328,12 +3334,6 @@
      "name": "Asianet Cinema (576p)",
      "urls": [
       "https://b-tr1.planetcast.in/asianet/master.m3u8"
-     ]
-    },
-    {
-     "name": "Asianet Movies (396p)",
-     "urls": [
-      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
      ]
     }
    ]
@@ -3760,6 +3760,12 @@
    "group": "LibreTV·全球IPTV",
    "channels": [
     {
+     "name": "Asianet Movies (396p)",
+     "urls": [
+      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
+     ]
+    },
+    {
      "name": "Atrescine (1080i)",
      "urls": [
       "http://138.59.177.78:9999/play/a0fv/index.m3u8"
@@ -3787,6 +3793,12 @@
      "name": "AXN (Portugal) (1080p)",
      "urls": [
       "http://188.115.15.121:8000/play/a02z"
+     ]
+    },
+    {
+     "name": "AXN (Spain) (720p)",
+     "urls": [
+      "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
      ]
     },
     {
@@ -4045,18 +4057,6 @@
      "name": "Canal Cine Dios",
      "urls": [
       "https://canal.mediaserver.com.co/live/cinedios.m3u8"
-     ]
-    },
-    {
-     "name": "Canal+ Action Europe Austria",
-     "urls": [
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc"
-     ]
-    },
-    {
-     "name": "Canal+ Action Europe Czechia",
-     "urls": [
-      "http://46.149.191.219:9106/play/a01g"
      ]
     }
    ]
@@ -4596,7 +4596,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-18 23:38:42 UTC",
+ "_generated_at": "2026-12-19 22:58:47 UTC",
  "_generator": "build_config.py",
  "_site_count": 12
 }
