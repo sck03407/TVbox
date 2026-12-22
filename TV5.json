@@ -2935,9 +2935,9 @@
      ]
     },
     {
-     "name": "A24 (1080p)",
+     "name": "A24 (720p)",
      "urls": [
-      "http://138.59.227.20:8000/play/a05u/index.m3u8"
+      "https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8"
      ]
     },
     {
@@ -3162,6 +3162,12 @@
      ]
     },
     {
+     "name": "Aflam TV (720p)",
+     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8"
+     ]
+    },
+    {
      "name": "Afra Film",
      "urls": [
       "https://afrafhls.wns.live/hls/stream.m3u8"
@@ -3369,12 +3375,6 @@
      "name": "ANTENNA Westerns",
      "urls": [
       "https://live.antenna-tv.com/vesterny/index.m3u8"
-     ]
-    },
-    {
-     "name": "Asianet Cinema (576p)",
-     "urls": [
-      "https://b-tr1.planetcast.in/asianet/master.m3u8"
      ]
     }
    ]
@@ -3801,6 +3801,12 @@
    "group": "LibreTV·全球IPTV",
    "channels": [
     {
+     "name": "Asianet Cinema (576p)",
+     "urls": [
+      "https://b-tr1.planetcast.in/asianet/master.m3u8"
+     ]
+    },
+    {
      "name": "Asianet Movies (396p)",
      "urls": [
       "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
@@ -4092,12 +4098,6 @@
      "name": "Canal Cine Dios",
      "urls": [
       "https://canal.mediaserver.com.co/live/cinedios.m3u8"
-     ]
-    },
-    {
-     "name": "Canal Hollywood (1080p)",
-     "urls": [
-      "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8"
      ]
     }
    ]
@@ -4637,7 +4637,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-20 23:28:08 UTC",
+ "_generated_at": "2026-12-22 02:05:42 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
