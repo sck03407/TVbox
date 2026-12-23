@@ -2134,6 +2134,12 @@
      ]
     },
     {
+     "name": "Changsha News Channel",
+     "urls": [
+      "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo"
+     ]
+    },
+    {
      "name": "Chifeng Comprehensive News Chanel",
      "urls": [
       "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8"
@@ -2150,18 +2156,60 @@
      "urls": [
       "http://live.cztv.cc:85/live/xwpd.m3u8"
      ]
-    },
-    {
-     "name": "Dongguan Comprehensive News Channel",
-     "urls": [
-      "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv"
-     ]
     }
    ]
   },
   {
    "group": "LibreTV·港澳台海外",
    "channels": [
+    {
+     "name": "TVBS-Asia",
+     "urls": [
+      "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "TVBS新闻",
+     "urls": [
+      "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "非凡新闻",
+     "urls": [
+      "http://167.88.62.43:64018/0.ts"
+     ]
+    },
+    {
+     "name": "寰宇新闻",
+     "urls": [
+      "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8"
+     ]
+    },
+    {
+     "name": "ViuTV",
+     "urls": [
+      "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv"
+     ]
+    },
+    {
+     "name": "翡翠台",
+     "urls": [
+      "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0"
+     ]
+    },
+    {
+     "name": "明珠台",
+     "urls": [
+      "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
+     ]
+    },
+    {
+     "name": "中视菁采",
+     "urls": [
+      "http://167.88.62.43:64009/0.ts"
+     ]
+    },
     {
      "name": "TVB星河",
      "urls": [
@@ -2413,54 +2461,6 @@
      "urls": [
       "https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8"
      ]
-    },
-    {
-     "name": "Outdoor Channel",
-     "urls": [
-      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "StarPlus",
-     "urls": [
-      "https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8"
-     ]
-    },
-    {
-     "name": "Safeer TV",
-     "urls": [
-      "https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Wild Planet",
-     "urls": [
-      "https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8"
-     ]
-    },
-    {
-     "name": "Wonder",
-     "urls": [
-      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wondernz-samsungnz/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Black News Channel",
-     "urls": [
-      "https://blacknewschannel-vizio.amagi.tv/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "BX Culture",
-     "urls": [
-      "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8"
-     ]
-    },
-    {
-     "name": "BX Inform",
-     "urls": [
-      "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8"
-     ]
     }
    ]
   },
@@ -2560,79 +2560,79 @@
     {
      "name": "Alkass Eight (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8"
      ]
     },
     {
      "name": "Alkass Five (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8"
      ]
     },
     {
      "name": "Alkass Four (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8"
      ]
     },
     {
      "name": "Alkass Nine (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8"
      ]
     },
     {
      "name": "Alkass One (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
      ]
     },
     {
      "name": "Alkass Seven (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8"
      ]
     },
     {
      "name": "Alkass SHOOF 2 (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8"
      ]
     },
     {
      "name": "Alkass SHOOF 3 (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
      ]
     },
     {
      "name": "Alkass SHOOF (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8"
      ]
     },
     {
      "name": "Alkass Six (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8"
      ]
     },
     {
      "name": "Alkass Ten (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8"
      ]
     },
     {
      "name": "Alkass Three (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8"
      ]
     },
     {
      "name": "Alkass Two (1080p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8"
      ]
     },
     {
@@ -2764,7 +2764,7 @@
     {
      "name": "beIN Sports 1 (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
      ]
     }
    ]
@@ -2854,12 +2854,6 @@
      "name": "24 Kanal (720p)",
      "urls": [
       "https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "24KZ (576p)",
-     "urls": [
-      "https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv"
      ]
     },
     {
@@ -3071,6 +3065,12 @@
      "urls": [
       "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8"
      ]
+    },
+    {
+     "name": "ABC News Live (720p)",
+     "urls": [
+      "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8"
+     ]
     }
    ]
   },
@@ -3218,13 +3218,13 @@
     {
      "name": "AMC Europe Poland (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8"
      ]
     },
     {
      "name": "AMC Europe Spain (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
      ]
     },
     {
@@ -3845,7 +3845,7 @@
     {
      "name": "AXN (Spain) (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
      ]
     },
     {
@@ -3953,7 +3953,7 @@
     {
      "name": "B4U Bhojpuri (1080p)",
      "urls": [
-      "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8"
+      "https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8"
      ]
     },
     {
@@ -3977,25 +3977,25 @@
     {
      "name": "beIN Movies 1 Premiere (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
      ]
     },
     {
      "name": "beIN Movies 2 Action (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8"
      ]
     },
     {
      "name": "beIN Movies 3 Drama (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
      ]
     },
     {
      "name": "beIN Movies 4 Family (720p)",
      "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
      ]
     },
     {
@@ -4156,12 +4156,6 @@
      ]
     },
     {
-     "name": "365 days TV (576p)",
-     "urls": [
-      "https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv"
-     ]
-    },
-    {
      "name": ".red HD (1080p)",
      "urls": [
       "http://178.134.1.158:8081/red/index.m3u8"
@@ -4200,12 +4194,6 @@
      ]
     },
     {
-     "name": "Avto24 (576p)",
-     "urls": [
-      "https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv"
-     ]
-    },
-    {
      "name": "Baby Time (576p)",
      "urls": [
       "http://178.134.1.158:8081/babytime/index.m3u8",
@@ -4219,16 +4207,9 @@
      ]
     },
     {
-     "name": "Big Planet (576p)",
-     "urls": [
-      "https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv"
-     ]
-    },
-    {
      "name": "Bober (576p)",
      "urls": [
-      "http://88.212.15.50/live/test_bober/playlist.m3u8",
-      "https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv"
+      "http://88.212.15.50/live/test_bober/playlist.m3u8"
      ]
     },
     {
@@ -4242,12 +4223,6 @@
      "urls": [
       "http://178.134.1.158:8081/BRIDGE/index.m3u8",
       "http://194.143.148.28:8080/RT_DOC/index.m3u8"
-     ]
-    },
-    {
-     "name": "BRIDGE Classic (576p)",
-     "urls": [
-      "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv"
      ]
     },
     {
@@ -4314,12 +4289,6 @@
      ]
     },
     {
-     "name": "Carousel International (576p)",
-     "urls": [
-      "https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv"
-     ]
-    },
-    {
      "name": "Cartoon Classics",
      "urls": [
       "http://88.218.242.237:8001/Cartoon_Classics"
@@ -4350,9 +4319,30 @@
      ]
     },
     {
-     "name": "Channel 5 International (576p)",
+     "name": "Channel 8 (576p)",
      "urls": [
-      "https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv"
+      "http://45.11.139.43:8555/8kanal/index.m3u8",
+      "http://tshift-1.telecoma.tv/8channel/index.m3u8",
+      "http://v4.proofix.ru/okino-tv/index.m3u8",
+      "https://v4.proofix.ru/8tv-russia/index.m3u8"
+     ]
+    },
+    {
+     "name": "Channel 8 International (576p) [Geo-blocked]",
+     "urls": [
+      "http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Channel 8 Novosibirsk (480i)",
+     "urls": [
+      "https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Channel 10 (576i)",
+     "urls": [
+      "https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
      ]
     }
    ]
@@ -4637,7 +4627,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-22 02:05:42 UTC",
+ "_generated_at": "2026-12-23 00:26:24 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
