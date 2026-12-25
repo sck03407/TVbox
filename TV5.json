@@ -3222,9 +3222,9 @@
      ]
     },
     {
-     "name": "AMC Europe Spain (720p)",
+     "name": "AMC Europe Spain (1080p)",
      "urls": [
-      "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8"
      ]
     },
     {
@@ -3700,6 +3700,12 @@
      ]
     },
     {
+     "name": "now Chinese Drama Channel",
+     "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama"
+     ]
+    },
+    {
      "name": "Pet Club TV (1080p)",
      "urls": [
       "https://petclub-samsungaus.amagi.tv/playlist.m3u8"
@@ -3721,6 +3727,18 @@
      "name": "Mei Ah Movie Channel (1080p)",
      "urls": [
       "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8"
+     ]
+    },
+    {
+     "name": "now Baogu Movies",
+     "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y"
+     ]
+    },
+    {
+     "name": "now Baogu Superstars",
+     "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y"
      ]
     },
     {
@@ -3766,9 +3784,27 @@
      ]
     },
     {
+     "name": "ViuTVsix",
+     "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6"
+     ]
+    },
+    {
      "name": "Hong Kong International Business Channel (1080p) [Geo-blocked]",
      "urls": [
       "https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8"
+     ]
+    },
+    {
+     "name": "HOY 76",
+     "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76"
+     ]
+    },
+    {
+     "name": "HOY 77",
+     "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77"
      ]
     },
     {
@@ -3781,6 +3817,12 @@
      "name": "Phoenix Chinese Channel (720p)",
      "urls": [
       "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8"
+     ]
+    },
+    {
+     "name": "HOY 78",
+     "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78"
      ]
     },
     {
@@ -4174,16 +4216,9 @@
      ]
     },
     {
-     "name": "Amedia Hit (576p)",
-     "urls": [
-      "http://flussonic.linkintel.ru/amedia-hit/index.m3u8"
-     ]
-    },
-    {
      "name": "Ani (576p)",
      "urls": [
-      "http://46.32.176.50/anitv/index.m3u8",
-      "http://flussonic.linkintel.ru/Ani/index.m3u8"
+      "http://46.32.176.50/anitv/index.m3u8"
      ]
     },
     {
@@ -4282,9 +4317,7 @@
     {
      "name": "Carousel (576p)",
      "urls": [
-      "http://31.148.5.241/kanal_8/index.m3u8",
       "http://88.212.15.50/live/test_karusel/playlist.m3u8",
-      "http://flussonic.linkintel.ru/Karusel/index.m3u8",
       "https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8"
      ]
     },
@@ -4304,12 +4337,6 @@
      "name": "Channel 4 (576p)",
      "urls": [
       "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Channel 5 (576p)",
-     "urls": [
-      "http://31.148.5.241/kanal_5/index.m3u8"
      ]
     },
     {
@@ -4343,6 +4370,31 @@
      "name": "Channel 10 (576i)",
      "urls": [
       "https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
+     ]
+    },
+    {
+     "name": "Channel 12 (576p) [Geo-blocked]",
+     "urls": [
+      "https://streaming.thestream.cyou/live/7004.m3u8"
+     ]
+    },
+    {
+     "name": "Channel One (576p)",
+     "urls": [
+      "http://45.153.24.78/1TV/index.m3u8",
+      "http://178.217.49.7/1/index.m3u8"
+     ]
+    },
+    {
+     "name": "Channel One Europa (480p)",
+     "urls": [
+      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
+     ]
+    },
+    {
+     "name": "Channel One HD (720p)",
+     "urls": [
+      "https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd"
      ]
     }
    ]
@@ -4627,7 +4679,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-24 00:14:10 UTC",
+ "_generated_at": "2026-12-25 00:08:49 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
