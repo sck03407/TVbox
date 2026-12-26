@@ -73,67 +73,6 @@
    ]
   },
   {
-   "key": "Real360",
-   "name": "360资源",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "NBA",
-    "惊悚片",
-    "家庭篇",
-    "古装片",
-    "历史片",
-    "悬疑片",
-    "犯罪片",
-    "灾难片",
-    "纪录片",
-    "短片",
-    "动画片",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "国产动漫",
-    "欧美动漫",
-    "日韩动漫",
-    "足球",
-    "未分类",
-    "西部片",
-    "爽文短剧",
-    "现代都市",
-    "年代穿越",
-    "古装仙侠",
-    "女频恋爱",
-    "成长逆袭",
-    "电影",
-    "连续剧",
-    "综艺",
-    "动漫",
-    "体育",
-    "篮球",
-    "脑洞悬疑",
-    "反转爽剧"
-   ]
-  },
-  {
    "key": "HuoHu",
    "name": "火狐采集",
    "type": 1,
@@ -189,6 +128,67 @@
     "综艺",
     "短剧",
     "体育赛事"
+   ]
+  },
+  {
+   "key": "Real360",
+   "name": "360资源",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "香港剧",
+    "韩国剧",
+    "欧美剧",
+    "NBA",
+    "惊悚片",
+    "家庭篇",
+    "古装片",
+    "历史片",
+    "悬疑片",
+    "犯罪片",
+    "灾难片",
+    "纪录片",
+    "短片",
+    "动画片",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "欧美动漫",
+    "日韩动漫",
+    "足球",
+    "未分类",
+    "西部片",
+    "爽文短剧",
+    "现代都市",
+    "年代穿越",
+    "女频恋爱",
+    "成长逆袭",
+    "电影",
+    "连续剧",
+    "综艺",
+    "动漫",
+    "体育",
+    "篮球",
+    "脑洞悬疑",
+    "古装仙侠",
+    "反转爽剧"
    ]
   },
   {
@@ -2983,7 +2983,7 @@
      ]
     },
     {
-     "name": "Abante TV (1080p)",
+     "name": "Abante News TV (1080p)",
      "urls": [
       "https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8"
      ]
@@ -4204,6 +4204,18 @@
      ]
     },
     {
+     "name": "A1 (576p)",
+     "urls": [
+      "http://58.147.140.106:8000/play/a0ji/index.m3u8"
+     ]
+    },
+    {
+     "name": "A2 (576p)",
+     "urls": [
+      "http://58.147.140.106:8000/play/a0jj/index.m3u8"
+     ]
+    },
+    {
      "name": "Afontovo",
      "urls": [
       "https://stream.afontovo.ru/hd.m3u8"
@@ -4222,10 +4234,82 @@
      ]
     },
     {
+     "name": "ANTENNA 70s Movies",
+     "urls": [
+      "https://live.antenna-tv.com/70s/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA 80s Movies",
+     "urls": [
+      "https://live.antenna-tv.com/80s/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Action Comedy",
+     "urls": [
+      "https://live.antenna-tv.com/komedii-boeviki/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Anime",
+     "urls": [
+      "https://live.antenna-tv.com/anime/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Cartoons",
+     "urls": [
+      "https://live.antenna-tv.com/multfilmy/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Comedy",
+     "urls": [
+      "https://live.antenna-tv.com/komedii/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Family",
+     "urls": [
+      "https://live.antenna-tv.com/dlya-semi/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Hollywood Classics",
+     "urls": [
+      "https://live.antenna-tv.com/gollivud-klassika/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Horror Comedy",
+     "urls": [
+      "https://live.antenna-tv.com/komedii-uzhasov/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Kids",
+     "urls": [
+      "https://live.antenna-tv.com/detskoe/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Noir",
+     "urls": [
+      "https://live.antenna-tv.com/noir/index.m3u8"
+     ]
+    },
+    {
      "name": "ART (576p)",
      "urls": [
       "http://89.104.114.24:8080/art/index.m3u8",
       "http://185.23.80.23:8080/ART/index.m3u8"
+     ]
+    },
+    {
+     "name": "Avto24 (576p)",
+     "urls": [
+      "http://185.121.1.163:8083/Avto24/index.m3u8"
      ]
     },
     {
@@ -4256,6 +4340,7 @@
     {
      "name": "BRIDGE (576p)",
      "urls": [
+      "http://58.147.140.106:8000/play/a0hw/index.m3u8",
       "http://178.134.1.158:8081/BRIDGE/index.m3u8",
       "http://194.143.148.28:8080/RT_DOC/index.m3u8"
      ]
@@ -4309,6 +4394,12 @@
      ]
     },
     {
+     "name": "Carousel (1080p)",
+     "urls": [
+      "https://stream.russian-tv.com/stream?channel=karusel"
+     ]
+    },
+    {
      "name": "Carousel (720p)",
      "urls": [
       "http://185.37.150.46/Karusel/index.m3u8"
@@ -4319,82 +4410,6 @@
      "urls": [
       "http://88.212.15.50/live/test_karusel/playlist.m3u8",
       "https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8"
-     ]
-    },
-    {
-     "name": "Cartoon Classics",
-     "urls": [
-      "http://88.218.242.237:8001/Cartoon_Classics"
-     ]
-    },
-    {
-     "name": "Channel 4 (1080p)",
-     "urls": [
-      "https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8"
-     ]
-    },
-    {
-     "name": "Channel 4 (576p)",
-     "urls": [
-      "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Channel 5 International (576i)",
-     "urls": [
-      "https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
-     ]
-    },
-    {
-     "name": "Channel 8 (576p)",
-     "urls": [
-      "http://45.11.139.43:8555/8kanal/index.m3u8",
-      "http://tshift-1.telecoma.tv/8channel/index.m3u8",
-      "http://v4.proofix.ru/okino-tv/index.m3u8",
-      "https://v4.proofix.ru/8tv-russia/index.m3u8"
-     ]
-    },
-    {
-     "name": "Channel 8 International (576p) [Geo-blocked]",
-     "urls": [
-      "http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Channel 8 Novosibirsk (480i)",
-     "urls": [
-      "https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
-     ]
-    },
-    {
-     "name": "Channel 10 (576i)",
-     "urls": [
-      "https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
-     ]
-    },
-    {
-     "name": "Channel 12 (576p) [Geo-blocked]",
-     "urls": [
-      "https://streaming.thestream.cyou/live/7004.m3u8"
-     ]
-    },
-    {
-     "name": "Channel One (576p)",
-     "urls": [
-      "http://45.153.24.78/1TV/index.m3u8",
-      "http://178.217.49.7/1/index.m3u8"
-     ]
-    },
-    {
-     "name": "Channel One Europa (480p)",
-     "urls": [
-      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
-     ]
-    },
-    {
-     "name": "Channel One HD (720p)",
-     "urls": [
-      "https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd"
      ]
     }
    ]
@@ -4679,7 +4694,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-25 00:08:49 UTC",
+ "_generated_at": "2026-12-26 00:01:10 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
