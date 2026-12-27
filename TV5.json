@@ -73,6 +73,67 @@
    ]
   },
   {
+   "key": "Real360",
+   "name": "360资源",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "香港剧",
+    "韩国剧",
+    "欧美剧",
+    "NBA",
+    "惊悚片",
+    "家庭篇",
+    "古装片",
+    "历史片",
+    "悬疑片",
+    "犯罪片",
+    "灾难片",
+    "纪录片",
+    "短片",
+    "动画片",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "欧美动漫",
+    "日韩动漫",
+    "足球",
+    "未分类",
+    "西部片",
+    "爽文短剧",
+    "现代都市",
+    "年代穿越",
+    "古装仙侠",
+    "女频恋爱",
+    "成长逆袭",
+    "电影",
+    "连续剧",
+    "综艺",
+    "动漫",
+    "体育",
+    "篮球",
+    "脑洞悬疑",
+    "反转爽剧"
+   ]
+  },
+  {
    "key": "HuoHu",
    "name": "火狐采集",
    "type": 1,
@@ -128,67 +189,6 @@
     "综艺",
     "短剧",
     "体育赛事"
-   ]
-  },
-  {
-   "key": "Real360",
-   "name": "360资源",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "NBA",
-    "惊悚片",
-    "家庭篇",
-    "古装片",
-    "历史片",
-    "悬疑片",
-    "犯罪片",
-    "灾难片",
-    "纪录片",
-    "短片",
-    "动画片",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "国产动漫",
-    "欧美动漫",
-    "日韩动漫",
-    "足球",
-    "未分类",
-    "西部片",
-    "爽文短剧",
-    "现代都市",
-    "年代穿越",
-    "女频恋爱",
-    "成长逆袭",
-    "电影",
-    "连续剧",
-    "综艺",
-    "动漫",
-    "体育",
-    "篮球",
-    "脑洞悬疑",
-    "古装仙侠",
-    "反转爽剧"
    ]
   },
   {
@@ -2056,12 +2056,6 @@
      ]
     },
     {
-     "name": "Xinjiang TV 5",
-     "urls": [
-      "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
-     ]
-    },
-    {
      "name": "Xinjiang TV 8",
      "urls": [
       "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1"
@@ -2155,6 +2149,12 @@
      "name": "Chuzhou News Channel (1080p)",
      "urls": [
       "http://live.cztv.cc:85/live/xwpd.m3u8"
+     ]
+    },
+    {
+     "name": "Dongguan Comprehensive News Channel",
+     "urls": [
+      "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv"
      ]
     }
    ]
@@ -3222,6 +3222,12 @@
      ]
     },
     {
+     "name": "AMC Europe Romania (576i)",
+     "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8"
+     ]
+    },
+    {
      "name": "AMC Europe Spain (1080p)",
      "urls": [
       "http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8"
@@ -3369,12 +3375,6 @@
      "name": "ANTENNA War",
      "urls": [
       "https://live.antenna-tv.com/voennye/index.m3u8"
-     ]
-    },
-    {
-     "name": "ANTENNA Westerns",
-     "urls": [
-      "https://live.antenna-tv.com/vesterny/index.m3u8"
      ]
     }
    ]
@@ -3702,7 +3702,7 @@
     {
      "name": "now Chinese Drama Channel",
      "urls": [
-      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama"
+      "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama"
      ]
     },
     {
@@ -3732,13 +3732,13 @@
     {
      "name": "now Baogu Movies",
      "urls": [
-      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y"
+      "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y"
      ]
     },
     {
      "name": "now Baogu Superstars",
      "urls": [
-      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y"
+      "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y"
      ]
     },
     {
@@ -3786,7 +3786,7 @@
     {
      "name": "ViuTVsix",
      "urls": [
-      "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6"
+      "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6"
      ]
     },
     {
@@ -3798,13 +3798,13 @@
     {
      "name": "HOY 76",
      "urls": [
-      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76"
+      "http://70.39.201.210/gatt?id=gat%3A%3Ahoy76"
      ]
     },
     {
      "name": "HOY 77",
      "urls": [
-      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77"
+      "http://70.39.201.210/gatt?id=gat%3A%3Ahoy77"
      ]
     },
     {
@@ -3822,7 +3822,7 @@
     {
      "name": "HOY 78",
      "urls": [
-      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78"
+      "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78"
      ]
     },
     {
@@ -3842,6 +3842,12 @@
   {
    "group": "LibreTV·全球IPTV",
    "channels": [
+    {
+     "name": "ANTENNA Westerns",
+     "urls": [
+      "https://live.antenna-tv.com/vesterny/index.m3u8"
+     ]
+    },
     {
      "name": "Asianet Cinema (576p)",
      "urls": [
@@ -3971,7 +3977,7 @@
     {
      "name": "AXN Latin America Andes (1080p)",
      "urls": [
-      "http://181.78.8.199:8000/play/a0cu/index.m3u8"
+      "http://38.250.174.39:8199/play/a03e/index.m3u8"
      ]
     },
     {
@@ -4134,12 +4140,6 @@
      "name": "Cafe Film",
      "urls": [
       "https://cafefhls.wns.live/hls/stream.m3u8"
-     ]
-    },
-    {
-     "name": "Canal Cine Dios",
-     "urls": [
-      "https://canal.mediaserver.com.co/live/cinedios.m3u8"
      ]
     }
    ]
@@ -4694,7 +4694,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-26 00:01:10 UTC",
+ "_generated_at": "2026-12-26 23:38:29 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
