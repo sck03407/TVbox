@@ -1924,12 +1924,6 @@
      ]
     },
     {
-     "name": "Fujian Straits TV",
-     "urls": [
-      "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8"
-     ]
-    },
-    {
      "name": "Guangdong Satellite TV [Not 24/7]",
      "urls": [
       "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8"
@@ -2155,6 +2149,12 @@
      "name": "Dongguan Comprehensive News Channel",
      "urls": [
       "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv"
+     ]
+    },
+    {
+     "name": "Harbin Comprehensive News Channel",
+     "urls": [
+      "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8"
      ]
     }
    ]
@@ -2522,6 +2522,12 @@
      ]
     },
     {
+     "name": "A Sports (720p)",
+     "urls": [
+      "https://live.msnetworks.net/a-sports/master.m3u8"
+     ]
+    },
+    {
      "name": "ACC Digital Network (1080p)",
      "urls": [
       "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8"
@@ -2555,90 +2561,6 @@
      "name": "Alfa Sport (1080p) [Not 24/7]",
      "urls": [
       "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx"
-     ]
-    },
-    {
-     "name": "Alkass Eight (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass Five (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass Four (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass Nine (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass One (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass Seven (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass SHOOF 2 (720p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass SHOOF 3 (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass SHOOF (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass Six (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass Ten (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass Three (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8"
-     ]
-    },
-    {
-     "name": "Alkass Two (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8"
-     ]
-    },
-    {
-     "name": "America Sports (1080p)",
-     "urls": [
-      "http://200.50.155.180:8010/play/a0h0d/index.m3u8"
      ]
     },
     {
@@ -2756,15 +2678,93 @@
      ]
     },
     {
-     "name": "beIN Sports 1 (720p)",
+     "name": "beIN Sports 2 France",
      "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
      ]
     },
     {
-     "name": "beIN Sports 1 France (1080p)",
+     "name": "beIN Sports English 2",
      "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA (1080p)",
+     "urls": [
+      "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "beIN SPORTS XTRA en Espanol (1080p)",
+     "urls": [
+      "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+     ]
+    },
+    {
+     "name": "BEK Sports West (720p)",
+     "urls": [
+      "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Belarus-5 (1080p) [Not 24/7]",
+     "urls": [
+      "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Belarus-5 Internet (1080p) [Not 24/7]",
+     "urls": [
+      "https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Bellator MMA",
+     "urls": [
+      "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8"
+     ]
+    },
+    {
+     "name": "Betis TV (1080p)",
+     "urls": [
+      "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Bicolor+ (720p)",
+     "urls": [
+      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Bicolor+ Premium 2 (720p)",
+     "urls": [
+      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Bicolor+ Premium 3 (720p)",
+     "urls": [
+      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8"
+     ]
+    },
+    {
+     "name": "Bicolor+ Premium [Geo-blocked]",
+     "urls": [
+      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8"
+     ]
+    },
+    {
+     "name": "Big Ten Network (720p)",
+     "urls": [
+      "http://23.237.104.106:8080/USA_BTN/index.m3u8"
+     ]
+    },
+    {
+     "name": "Billiard TV (1080p) [Geo-blocked]",
+     "urls": [
+      "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8"
      ]
     }
    ]
@@ -3162,12 +3162,6 @@
      ]
     },
     {
-     "name": "Aflam TV (720p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8"
-     ]
-    },
-    {
      "name": "Afra Film",
      "urls": [
       "https://afrafhls.wns.live/hls/stream.m3u8"
@@ -3198,6 +3192,12 @@
      ]
     },
     {
+     "name": "AMC Europe (1080p)",
+     "urls": [
+      "http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8"
+     ]
+    },
+    {
      "name": "AMC Europe Bulgary",
      "urls": [
       "http://212.70.131.37:8000/play/a05k"
@@ -3216,21 +3216,9 @@
      ]
     },
     {
-     "name": "AMC Europe Poland (720p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8"
-     ]
-    },
-    {
      "name": "AMC Europe Romania (576i)",
      "urls": [
       "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8"
-     ]
-    },
-    {
-     "name": "AMC Europe Spain (1080p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8"
      ]
     },
     {
@@ -3375,6 +3363,18 @@
      "name": "ANTENNA War",
      "urls": [
       "https://live.antenna-tv.com/voennye/index.m3u8"
+     ]
+    },
+    {
+     "name": "ANTENNA Westerns",
+     "urls": [
+      "https://live.antenna-tv.com/vesterny/index.m3u8"
+     ]
+    },
+    {
+     "name": "Asianet Cinema (576p)",
+     "urls": [
+      "https://b-tr1.planetcast.in/asianet/master.m3u8"
      ]
     }
    ]
@@ -3748,12 +3748,6 @@
      ]
     },
     {
-     "name": "HOY Infotainment (1080p) [Geo-blocked]",
-     "urls": [
-      "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8"
-     ]
-    },
-    {
      "name": "RTHK TV 31 (1080p) [Geo-blocked]",
      "urls": [
       "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8"
@@ -3826,6 +3820,12 @@
      ]
     },
     {
+     "name": "HOY Infotainment (1080p) [Geo-blocked]",
+     "urls": [
+      "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8"
+     ]
+    },
+    {
      "name": "Phoenix InfoNews Channel (720p)",
      "urls": [
       "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8"
@@ -3842,18 +3842,6 @@
   {
    "group": "LibreTV·全球IPTV",
    "channels": [
-    {
-     "name": "ANTENNA Westerns",
-     "urls": [
-      "https://live.antenna-tv.com/vesterny/index.m3u8"
-     ]
-    },
-    {
-     "name": "Asianet Cinema (576p)",
-     "urls": [
-      "https://b-tr1.planetcast.in/asianet/master.m3u8"
-     ]
-    },
     {
      "name": "Asianet Movies (396p)",
      "urls": [
@@ -3888,12 +3876,6 @@
      "name": "AXN (Portugal) (1080p)",
      "urls": [
       "http://188.115.15.121:8000/play/a02z"
-     ]
-    },
-    {
-     "name": "AXN (Spain) (720p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
      ]
     },
     {
@@ -4023,30 +4005,6 @@
      ]
     },
     {
-     "name": "beIN Movies 1 Premiere (720p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
-     ]
-    },
-    {
-     "name": "beIN Movies 2 Action (720p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8"
-     ]
-    },
-    {
-     "name": "beIN Movies 3 Drama (720p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
-     ]
-    },
-    {
-     "name": "beIN Movies 4 Family (720p)",
-     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
-     ]
-    },
-    {
      "name": "BET Cinema",
      "urls": [
       "https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8"
@@ -4140,6 +4098,48 @@
      "name": "Cafe Film",
      "urls": [
       "https://cafefhls.wns.live/hls/stream.m3u8"
+     ]
+    },
+    {
+     "name": "Canal Cine Dios",
+     "urls": [
+      "https://canal.mediaserver.com.co/live/cinedios.m3u8"
+     ]
+    },
+    {
+     "name": "Canal+ Action Europe Slovakia (720p)",
+     "urls": [
+      "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8"
+     ]
+    },
+    {
+     "name": "CCTV-6 [Geo-blocked]",
+     "urls": [
+      "https://live.eac-news.com/CCTV/streams/cctv6.m3u8"
+     ]
+    },
+    {
+     "name": "CCTV-6 HD (1080p)",
+     "urls": [
+      "http://69.30.245.50/live/cctv6.m3u8"
+     ]
+    },
+    {
+     "name": "CCTV-Storm Theater (1080p)",
+     "urls": [
+      "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub"
+     ]
+    },
+    {
+     "name": "CCTV-The First Theater (1080p)",
+     "urls": [
+      "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub"
+     ]
+    },
+    {
+     "name": "Celestial Classic Movies",
+     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Acccm"
      ]
     }
    ]
@@ -4694,7 +4694,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-27 23:46:08 UTC",
+ "_generated_at": "2026-12-29 02:56:10 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
