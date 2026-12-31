@@ -1906,6 +1906,12 @@
      ]
     },
     {
+     "name": "Chaozhou Comprehensive Channel",
+     "urls": [
+      "http://27.41.251.17:1080/hls/503/index.m3u8"
+     ]
+    },
+    {
      "name": "CHC Home Theater (1080p)",
      "urls": [
       "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8"
@@ -2149,12 +2155,6 @@
      "name": "Dongguan Comprehensive News Channel",
      "urls": [
       "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv"
-     ]
-    },
-    {
-     "name": "Harbin Comprehensive News Channel",
-     "urls": [
-      "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8"
      ]
     }
    ]
@@ -3808,6 +3808,12 @@
      ]
     },
     {
+     "name": "Pearl",
+     "urls": [
+      "http://27.41.251.17:1080/hls/568/index.m3u8"
+     ]
+    },
+    {
      "name": "Phoenix Chinese Channel (720p)",
      "urls": [
       "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8"
@@ -4089,9 +4095,33 @@
      ]
     },
     {
+     "name": "Canal+ Action Europe Czechia",
+     "urls": [
+      "http://176.65.153.99:3001/play/a017/index.m3u8"
+     ]
+    },
+    {
      "name": "Canal+ Action Europe Slovakia (720p)",
      "urls": [
       "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8"
+     ]
+    },
+    {
+     "name": "Canal+ Cesko",
+     "urls": [
+      "http://176.65.153.99:3001/play/a01p/index.m3u8"
+     ]
+    },
+    {
+     "name": "Canal+ Classics",
+     "urls": [
+      "http://176.65.153.99:3002/play/a01u/index.m3u8"
+     ]
+    },
+    {
+     "name": "Canal+ Drama Czechia",
+     "urls": [
+      "http://176.65.153.99:3002/play/a00v/index.m3u8"
      ]
     },
     {
@@ -4116,30 +4146,6 @@
      "name": "CCTV-The First Theater (1080p)",
      "urls": [
       "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub"
-     ]
-    },
-    {
-     "name": "Celestial Classic Movies",
-     "urls": [
-      "http://70.39.201.210/gatt?id=gat%3A%3Acccm"
-     ]
-    },
-    {
-     "name": "Charge! (1080p)",
-     "urls": [
-      "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8"
-     ]
-    },
-    {
-     "name": "CHC Action (1080p)",
-     "urls": [
-      "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8"
-     ]
-    },
-    {
-     "name": "Christmas Magic (720p)",
-     "urls": [
-      "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8"
      ]
     }
    ]
@@ -4694,7 +4700,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-30 01:19:42 UTC",
+ "_generated_at": "2026-12-31 01:00:02 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
