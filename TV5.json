@@ -2672,9 +2672,9 @@
      ]
     },
     {
-     "name": "Band Sports (1080p)",
+     "name": "Band Sports (720p)",
      "urls": [
-      "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8"
+      "http://170.83.16.50/BAND_SPORTS/index.m3u8"
      ]
     },
     {
@@ -4053,12 +4053,6 @@
      ]
     },
     {
-     "name": "Box Hits (720p)",
-     "urls": [
-      "http://antm.dynu.net:14285/rtp/232.84.1.10:8034"
-     ]
-    },
-    {
      "name": "Bravo Farsi TV (360p)",
      "urls": [
       "https://bravoohls.wns.live/hls/stream.m3u8"
@@ -4146,6 +4140,12 @@
      "name": "CCTV-The First Theater (1080p)",
      "urls": [
       "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub"
+     ]
+    },
+    {
+     "name": "Celestial Classic Movies",
+     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Acccm"
      ]
     }
    ]
@@ -4700,7 +4700,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-31 01:00:02 UTC",
+ "_generated_at": "2027-01-01 01:22:09 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
