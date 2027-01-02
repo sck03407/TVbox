@@ -2678,15 +2678,9 @@
      ]
     },
     {
-     "name": "beIN Sports 2 France",
+     "name": "beIN Sports (1080p)",
      "urls": [
-      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
-     ]
-    },
-    {
-     "name": "beIN Sports English 2",
-     "urls": [
-      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
+      "http://tamymo.info/live/tamymobd13qq/passbd13qq/6515348.m3u8"
      ]
     },
     {
@@ -2765,6 +2759,12 @@
      "name": "Billiard TV (1080p) [Geo-blocked]",
      "urls": [
       "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8"
+     ]
+    },
+    {
+     "name": "Boks TV (720p)",
+     "urls": [
+      "http://31.148.48.15/Boks_TV/index.m3u8"
      ]
     }
    ]
@@ -4700,7 +4700,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2027-01-01 01:22:09 UTC",
+ "_generated_at": "2027-01-02 01:12:30 UTC",
  "_generator": "build_config.py",
  "_site_count": 13
 }
